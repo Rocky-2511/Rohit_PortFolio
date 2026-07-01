@@ -1,0 +1,2 @@
+*.rar filter=lfs diff=lfs merge=lfs -text
+docs/E-Commerce[[:space:]]Product[[:space:]]Editing.rar filter=lfs diff=lfs merge=lfs -text
